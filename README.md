@@ -1,4 +1,4 @@
-# kairos-software-testing-portfolio
+**# kairos-software-testing-portfolio
 ISTQB CTFL portfolio demonstrating test design, system testing and defect reporting for an AI-driven coaching platform.
 
 **About This Portfolio**
@@ -18,66 +18,93 @@ Kairos is an AI coaching platform that:
 - Provides root cause analysis on post-training performance to determine base issue to improve overall skill
 This portfolio focuses on test design, test levels, and defect reporting, rather than application development.
 
-**1. Testing Objectives**
+# 1. Testing Objectives
 The goal of this repository is to demonstrate:
-- Understanding of test levels (Unit, System, System Integration)
-- Ability to design high-quality test cases
-- Ability to identify and document meaningful defects
-- Application of CTFL theory to practical examples
+- Understanding of test levels:
+  - Unit Testing
+  - System Testing
+  - System Integration Testing
+  - Functional and integration test design
+- Risk-based thinking
+- Defect lifecycle management
+- AI system validation considerations
+- Traceability between test cases and defects
+- Application of ISTQB CTFL theory
 
-**2. Test Artifacts Included**
-**2.1. Unit Testing – Analysis Module**
-**Scope**
-Validates that the LLM-based analysis module correctly:
-- Interprets a QA rubric and scoring guidelines
-- Produces scores and feedback consistent with human-evaluated calls
-**Key Focus Areas**
-- Accuracy of scoring
-- Consistent application of rubric criteria
-- Alignment with expected outputs
+# 2. Test Artifacts Included**
+## 2.1. Unit Testing – Analysis Module
+**Focus:** 
+Validate LLM-based scoring logic.
+**Scope:**
+- Interpretation of QA rubric
+- Score consistency against human baseline
+- Commentary relevance
+- Training alignment
 **Artifacts:**
-Unit Test Case: Analysis Module Scoring Validation
-Defect Report: DEF-UT-AN-001 – Inconsistent scoring against QA rubric
+TC-UT-AN-001 – Rubric-Based Scoring Accuracy
+DEF-UT-AN-001 – Inconsistent scoring against QA rubric
 
-**2.2. System Integration Testing – HR System Integration**
-**Scope**
-Validates integration between Kairos and the HR platform to ensure:
-- Correct employee identity linkage
-- Accurate upload of performance data
-**Key Focus Areas**
-- Data integrity
-- Correct system-to-system mapping
-- Prevention of duplicate or incorrect employee records
+## 2.2. System Integration Testing – HR System Integration
+**Focus:**
+Identity mapping and performance data synchronisation.
+**Scope:**
+- Employee identity linkage
+- Correct performance data updates
+- Data integrity across systems
 **Artifacts:**
-System Integration Test Case: HR Profile Linking & Performance Sync
-Defect Report: DEF-SIT-HR-001 - Wrong User Metrics Updated
+TC-SI-HR-001 – Employee Linking & Performance Sync
+DEF-SIT-HR-001 – Performance data synchronised to incorrect employee profile
 
-**2.3. System Testing – Continuous Learning Cycle**
+## 2.3. System Testing – End-to-End Continuous Learning Cycle
+**Focus:** 
+Full AI-driven continuous improvement loop.
 **Scope**
-Validates the full end-to-end continuous improvement workflow:
-- Batch analysis of historical calls
-- Performance scoring and root cause analysis
+- Weekly batch analysis
+- Root cause identification
 - Bespoke training generation
-- Training delivery via LMS
-- Post-training performance monitoring
-- Improved training recommendations over time
-**Key Focus Areas**
-- End-to-end data flow
-- Feedback loop effectiveness
-- Business value of AI-driven recommendations
+- LMS delivery
+- Post-training performance tracking
+- Adaptive training refinement
 **Artifacts:**
-System Test Case: Continuous Learning Lifecycle
-Defect Report: DEF-ST-CL-001 – Post-training data not influencing subsequent training
+TC-ST-CL-001 – End-to-End Continuous Learning Lifecycle
+DEF-ST-CL-001 – Post-training data not influencing subsequent training
 
-**3. Defect Management**
+## 2.4. General Functional Test Cases
+Foundational functional test cases covering:
+- Authentication
+- Session handling
+- Navigation
+- Validation
+- Security
+- Workflow stability
+Includes:
+TC-GF-001 to TC-GF-010
+
+# 3. Defect Management
 All defects are documented with:
 - Clear reproduction steps
+- Preconditions
 - Expected vs actual results
 - Severity and priority
 - Business and system impact
+- Observations and system behaviour analysis
+
+# 4. Skills Demonstrated
+- Test case design techniques
+- Equivalence partitioning (conceptual)
+- Risk-based prioritisation
+- Traceability thinking
+- Integration testing strategy
+- AI system validation awareness
+- Clear stakeholder-friendly documentation
+- Structured defect reporting
+
+#Automation Framework
+Playwright automation framework available here:
+https://github.com/renatabriajraj/kairos-playwright-automation-framework
 
 **Author**
-Renata Briajraj
+_Renata Briajraj_
 ISTQB CTFL Certified
 Aspiring Software Tester | Quality Advocate
 
@@ -90,3 +117,4 @@ Aspiring Software Tester | Quality Advocate
 Traceability between test cases and defects
 
 
+**
