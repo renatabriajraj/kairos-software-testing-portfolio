@@ -1,7 +1,8 @@
-**# kairos-software-testing-portfolio
+# kairos-software-testing-portfolio
 ISTQB CTFL portfolio demonstrating test design, system testing and defect reporting for an AI-driven coaching platform.
 
-**About This Portfolio**
+### About This Portfolio
+
 This repository is intended to demonstrate testing thinking, not automation or code.
 All test cases and defects are written to be:
 - Clear
@@ -9,7 +10,8 @@ All test cases and defects are written to be:
 - Understandable to technical and non-technical stakeholders
 This repository showcases my practical application of ISTQB CTFL concepts through a realistic AI-driven enterprise system called Kairos.
 
-**About Kairos**
+### About Kairos
+
 Kairos is an AI coaching platform that:
 - Analyses user calls using an LLM-based analysis module
 - Generates bespoke training based on performance gaps and user specific learning styles
@@ -31,7 +33,7 @@ The goal of this repository is to demonstrate:
 - Traceability between test cases and defects
 - Application of ISTQB CTFL theory
 
-# 2. Test Artifacts Included**
+# 2. Test Artifacts Included
 ## 2.1. Unit Testing – Analysis Module
 **Focus:** 
 Validate LLM-based scoring logic.
@@ -99,22 +101,13 @@ All defects are documented with:
 - Clear stakeholder-friendly documentation
 - Structured defect reporting
 
-#Automation Framework
+# 5. Automation Framework
 Playwright automation framework available here:
 https://github.com/renatabriajraj/kairos-playwright-automation-framework
 
-**Author**
-_Renata Briajraj_
+
+### Author
+**Renata Briajraj**
+
 ISTQB CTFL Certified
 Aspiring Software Tester | Quality Advocate
-
-[CTFL Concepts Demonstrated]
-- Test levels and types
-- Functional and integration testing
-- Risk-based testing
-- Defect lifecycle and prioritisation
-- Testing of AI-assisted systems
-Traceability between test cases and defects
-
-
-**
